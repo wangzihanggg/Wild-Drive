@@ -62,7 +62,7 @@ def main():
 
     # ---------- dataset ----------
     data_root = "./"
-    data_json = "./OR-C2P-validation.json"
+    data_json = "./OR-C2P-training.json"
     train_dataset = VLMDataset(data_root, data_json, tokenizer, processor, config)
 
     # ---------- training ----------
